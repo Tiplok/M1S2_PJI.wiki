@@ -1,11 +1,3 @@
-# Introduction
-
-Bienvenue sur le Wiki de notre projet du second semestre de première année de Master INFO à Lille 1.  
-Étudiants : Nicolas Vasseur et Valentin Ramecourt  
-Encadrant : [M. Bilasco](http://www.lifl.fr/~bilasco/)
-
-# Règles du jeu
-
 ## ---------- Environnement ----------
 
 Plateau de 16 sur 9 cases pour un total de 144 cases.

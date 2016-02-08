@@ -35,7 +35,8 @@ Le but du projet est de construire une application web d'un jeu par navigateur q
 On dispose d'un terrain de AxA cases.  
 La taille du terrain reste à définir. Il pourrait s'agrandir au fur et à mesure du jeu éventuellement.  
 Sur chaque case, il sera possible d'y mettre une fôret d'arbres d'un certain type.  
-Chaque fôret d'arbres connaît une croissance différente selon son type, l'eau dont elle dispose qui sera indispensable pour permettre une croissance optimale. Il faudra donc gérer le positionnement des fôrets d'arbres selon leurs besoins nutritionnels afin d'obtenir le meilleur rendement d'oxygène possible en un minimum de temps.  
+Chaque fôret d'arbres connaît une croissance différente selon son type, l'eau dont elle dispose qui sera indispensable pour permettre une croissance optimale.  
+Il faudra donc gérer le positionnement des fôrets d'arbres selon leurs besoins nutritionnels afin d'obtenir le meilleur rendement d'oxygène possible en un minimum de temps.  
 La météo pourrait être un facteur à prendre en compte tout au long du développement de cette forêt.
 
 

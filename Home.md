@@ -39,7 +39,7 @@ Case ville
 
 Case forêt d'arbre
 - Taille : 1x1
-- Type/Facteur d'oxygène : Chêne, Pin, Hêtre, Épicéa
+- Type : Chêne, Pin, Hêtre, Épicéa
 - Facteur d'oxygène : 20, 18, 16, 22 (respectivement pour chaque type)
 - Coût de plantation (selon Type) : 9 000, 8 000, 7000, 10 000
 - Eau requis (selon Type) : 200, 180, 160, 220

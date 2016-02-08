@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Bienvenue sur le Wiki de notre projet du second semestre de première année de Master INFO à Lille 1.  
 Étudiants : Nicolas Vasseur et Valentin Ramecourt  
@@ -8,7 +8,7 @@ Encadrant : [M. Bilasco](http://www.lifl.fr/~bilasco/)
 
 ### --- Introduction ---
 
-Nous souhaitons proposer notre propre sujet mettant en avant le domaine web car celui-ci nous tient spécialement à coeur et le cursus que nous avons suivi n'a pas vraiment mis l'accent sur cet aspect de l'informatique.
+Nous souhaitons proposer notre propre sujet mettant en avant le domaine web car celui-ci nous tient spécialement à coeur et le cursus que nous avons suivi n'a pas vraiment mis l'accent sur cet aspect de l'informatique.  
 C'est pourquoi nous souhaitons faire un site web afin de pouvoir mettre en oeuvre des compétences web plus approfondies que celles vues pendant nos études.
 
 
@@ -32,10 +32,11 @@ Le but du projet est de construire une application web d'un jeu par navigateur q
 
 ### --- Détails ---
 
-On dispose d'un terrain de AxA cases.
-La taille du terrain reste à définir. Il pourrait s'agrandir au fur et à mesure du jeu éventuellement.
-Sur chaque case, il sera possible d'y mettre une fôret d'arbres d'un certain type.
-Chaque fôret d'arbres connaît une croissance différente selon son type, l'eau dont elle dispose qui sera indispensable pour permettre une croissance optimale. Il faudra donc gérer le positionnement des fôrets d'arbres selon leurs besoins nutritionnels afin d'obtenir le meilleur rendement d'oxygène possible en un minimum de temps. La météo pourrait être un facteur à prendre en compte tout au long du développement de cette forêt.
+On dispose d'un terrain de AxA cases.  
+La taille du terrain reste à définir. Il pourrait s'agrandir au fur et à mesure du jeu éventuellement.  
+Sur chaque case, il sera possible d'y mettre une fôret d'arbres d'un certain type.  
+Chaque fôret d'arbres connaît une croissance différente selon son type, l'eau dont elle dispose qui sera indispensable pour permettre une croissance optimale. Il faudra donc gérer le positionnement des fôrets d'arbres selon leurs besoins nutritionnels afin d'obtenir le meilleur rendement d'oxygène possible en un minimum de temps.  
+La météo pourrait être un facteur à prendre en compte tout au long du développement de cette forêt.
 
 
 ### --- Début de conception ---
@@ -65,7 +66,7 @@ Email : varchar
 Terrain : array(case)  
 
 
---- Contexte technique ---
+### --- Contexte technique ---
 
 Les technologies utilisées sont HTML 5/CSS3/Javascript/Jquery/PHP/MySQL.  
 Environnement de développement web : WampServer  
@@ -73,7 +74,7 @@ Environnement de développement intégré envisagé : Netbeans
 Le projet sera versionné à l'aide de GitHub.  
 
 
---- Proposé par ---
+### --- Proposé par ---
 
 Nicolas Vasseur  
 Valentin Ramecourt  

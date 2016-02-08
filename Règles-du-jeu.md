@@ -1,4 +1,4 @@
-## ---------- Environnement ----------
+## Environnement
 
 Plateau de 16 sur 9 cases pour un total de 144 cases.
 Le plateau dispose de 2 couches :
@@ -13,7 +13,7 @@ La plantation d'une forêt d'arbre a un coût défini selon le type d'arbre (var
 L'oxygène est exprimé en g/jour.
 L'eau est exprimé en L/jour.
 
-### ----- Caractéristiques des cases -----
+### --- Caractéristiques des cases ---
 
 Case vide
 - Taille : 1x1
@@ -40,7 +40,7 @@ Case forêt d'arbre
     - si eau fournie = eau requis :: Facteur d'oxygène
     - si eau fournie > eau requis :: Eau requis/Eau fournie * Facteur d'oxygène
 
-### ----- Définition du score -----
+### --- Définition du score ---
 
 Le score dépend des facteurs suivants : Argent dépensé, Surplus d'oxygène, Manque d'oxygène, Oxygène efficace
 

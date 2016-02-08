@@ -1,4 +1,8 @@
-Bienvenue sur le wiki M1S2_PJI !
+# Introduction
+
+Bienvenue sur le Wiki de notre projet du second semestre de première année de Master INFO à Lille 1.  
+Étudiants : Nicolas Vasseur et Valentin Ramecourt  
+Encadrant : [M. Bilasco](http://www.lifl.fr/~bilasco/)
 
 # Règles du jeu
 
@@ -9,7 +13,7 @@ Le plateau dispose de 2 couches :
 - Première couche qui représente les cases vides, ville ou rivière
 - Deuxième couche qui représente les cases dont une forêt est présente
 
-On dispose d'un montant d'argent au début du jeu : 1 000 000 €
+On dispose d'un montant d'argent au début du jeu : 1 000 000 €.  
 La plantation d'une forêt d'arbre a un coût défini selon le type d'arbre.
 
 L'oxygène est exprimé en g/jour.
@@ -38,9 +42,9 @@ Case forêt d'arbre
 - Eau requis (selon Type) : 200, 180, 160, 220
 - Facteur d'oxygène : 20, 18, 16, 22
 - Oxygène produite (aux 8 cases alentours) : 
-    si eau fournie < eau requis :: Eau fournie/Eau requis * Facteur d'oxygène
-    si eau fournie = eau requis :: Facteur d'oxygène
-    si eau fournie > eau requis :: Eau requis/Eau fournie * Facteur d'oxygène
+    - si eau fournie < eau requis :: Eau fournie/Eau requis * Facteur d'oxygène
+    - si eau fournie = eau requis :: Facteur d'oxygène
+    - si eau fournie > eau requis :: Eau requis/Eau fournie * Facteur d'oxygène
 
 ### ----- Définition du score -----
 

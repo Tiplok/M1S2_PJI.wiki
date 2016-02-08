@@ -10,7 +10,7 @@ Encadrant : [M. Bilasco](http://www.lifl.fr/~bilasco/)
 
 Plateau de 16 sur 9 cases pour un total de 144 cases.
 Le plateau dispose de 2 couches :
-- Première couche qui représente les cases vides, ville ou rivière
+- Première couche qui représente les cases vides, villes ou rivières
 - Deuxième couche qui représente les cases dont une forêt est présente
 
 On dispose d'un montant d'argent au début du jeu : 1 000 000 €.  

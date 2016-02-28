@@ -6,6 +6,7 @@ Le plateau dispose de 2 couches :
 - Deuxième couche qui représente les cases dont une forêt est présente 
  
 Initialement, il y aura environ 20 cases de ville, 30 cases de rivière et 100 cases vides.
+Schéma du plateau de départ à venir...
 
 On dispose d'un montant d'argent au début du jeu : 1 000 000 €.  
 La plantation d'une forêt d'arbre a un coût défini selon le type d'arbre (variant de 7 000 à 10 000 €).
@@ -34,7 +35,7 @@ Case forêt d'arbre
 - Type : Chêne, Pin, Hêtre, Épicéa
 - Facteur d'oxygène : 20, 18, 16, 22 (respectivement pour chaque type)
 - Coût de plantation (selon Type) : 9 000, 8 000, 7000, 10 000
-- Eau requis (selon Type) : 200, 180, 160, 220
+- Eau requise (selon Type) : 200, 180, 160, 220
 - Oxygène produite (aux 8 cases alentours) : 
     - si eau fournie < eau requis :: Eau fournie/Eau requis * Facteur d'oxygène
     - si eau fournie = eau requis :: Facteur d'oxygène
@@ -44,6 +45,18 @@ Case forêt d'arbre
 
 Le score dépend des facteurs suivants : Argent dépensé, Surplus d'oxygène, Manque d'oxygène, Oxygène efficace
 
-Formule provisoire : Argent total - Argent dépensé - Surplus d'oxygène - Manque d'oxygène + Oxygène efficace
+Formule : Argent total - Argent dépensé - Surplus d'oxygène - Manque d'oxygène + Oxygène efficace
 
-Plus de détails à venir...
+Exemple :
+Argent total = 1 000 000
+Argent dépensé = 700 000
+Oxygène à founir : 10 000
+Oxygène en trop : 1 500
+Oxygène en manque : 1 000
+Oxygène efficace : 9 000
+
+Score : 1 000 000 - 700 000 - 1500 - 1000 + 9000 = 306 500
+L'idée sera d'équilibrer le poids de l'argent et de l'oxygène en appliquant des facteurs, dans ce cas nous pourrions appliquer un facteur 0.1 sur l'argent afin de réduire son importance.
+Score : 10 000 - 7 000 - 1500 - 1000 + 9000 = 9500
+
+Il faudra donc essayer de produire l'oxygène optimal (ni trop ni pas assez) tout en dépensant le moins possible d'argent.

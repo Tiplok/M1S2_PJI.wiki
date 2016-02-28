@@ -5,7 +5,7 @@ Le plateau dispose de 2 couches :
 - Première couche qui représente les cases vides, villes ou rivières
 - Deuxième couche qui représente les cases dont une forêt est présente 
  
-Initialement, il y aura environ 20 cases de ville, 30 cases de rivière et 100 cases vides.
+Initialement, il y aura environ 20 cases de ville, 30 cases de rivière et 100 cases vides.  
 Schéma du plateau de départ à venir...
 
 On dispose d'un montant d'argent au début du jeu : 1 000 000 €.  

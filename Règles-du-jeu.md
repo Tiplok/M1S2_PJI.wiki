@@ -50,13 +50,15 @@ Formule : Argent total - Argent dépensé - Surplus d'oxygène - Manque d'oxygè
 Exemple :  
 Argent total = 1 000 000  
 Argent dépensé = 700 000  
-Oxygène à fournir : 10 000  
-Oxygène en trop : 1 500  
-Oxygène en manque : 1 000  
-Oxygène efficace : 9 000
+Oxygène à fournir = 10 000  
+Oxygène en trop = 1 500  
+Oxygène en manque = 1 000  
+Oxygène efficace = 9 000
 
-Score : 1 000 000 - 700 000 - 1500 - 1000 + 9000 = 306 500  
-L'idée sera d'équilibrer le poids de l'argent et de l'oxygène en appliquant des facteurs, dans ce cas nous pourrions appliquer un facteur 0.1 sur l'argent afin de réduire son importance.  
-Score : 10 000 - 7 000 - 1500 - 1000 + 9000 = 9500
+Score final : 1 000 000 - 700 000 - 1500 - 1000 + 9000 = 306 500
+
+Dans notre cas, l'argent a trop d'importance. L'idée sera d'équilibrer le poids de l'argent et de l'oxygène en appliquant des facteurs, nous pourrions ainsi appliquer un facteur 0.1 sur l'argent afin de réduire son importance.
+
+Score final après application du facteur : 10 000 - 7 000 - 1500 - 1000 + 9000 = 9500
 
 Il faudra donc essayer de produire l'oxygène optimal (ni trop ni pas assez) tout en dépensant le moins possible d'argent.

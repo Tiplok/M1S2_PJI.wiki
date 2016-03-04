@@ -6,7 +6,8 @@ Le plateau dispose de 2 couches :
 - Deuxième couche qui représente les cases dont une forêt est présente 
  
 Initialement, il y aura environ 20 cases de ville, 30 cases de rivière et 100 cases vides.  
-Schéma du plateau de départ à venir...
+Schéma du plateau de départ :  
+![Aperçu du plateau de départ](http://postimg.org/image/qnu75x0t3/)
 
 On dispose d'un montant d'argent au début du jeu : 1 000 000 €.  
 La plantation d'une forêt d'arbre a un coût défini selon le type d'arbre (variant de 7 000 à 10 000 €).

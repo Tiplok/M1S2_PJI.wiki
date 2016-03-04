@@ -34,13 +34,13 @@ Case ville
 Case forêt d'arbre
 - Taille : 1x1
 - Type : Chêne, Pin, Hêtre, Épicéa
-- Facteur d'oxygène : 20, 18, 16, 22 (respectivement pour chaque type)
+- Oxygène produit par défaut (selon Type) : 20, 18, 16, 22
 - Coût de plantation (selon Type) : 9 000, 8 000, 7000, 10 000
 - Eau requise (selon Type) : 200, 180, 160, 220
 - Oxygène produite (aux 8 cases alentours) : 
-    - si eau fournie < eau requis :: Eau fournie/Eau requis * Facteur d'oxygène
-    - si eau fournie = eau requis :: Facteur d'oxygène
-    - si eau fournie > eau requis :: Eau requis/Eau fournie * Facteur d'oxygène
+    - si eau fournie < eau requis :: Eau fournie/Eau requis * Oxygène par défaut
+    - si eau fournie = eau requis :: Oxygène par défaut
+    - si eau fournie > eau requis :: Eau requis/Eau fournie * Oxygène par défaut
 
 ### --- Définition du score ---
 
